@@ -1,0 +1,5 @@
+ultralytics
+opencyv-python
+numpy
+streamlit
+opencv-python-headless
